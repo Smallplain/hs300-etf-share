@@ -2,14 +2,14 @@
   "title": "头部5只沪深300ETF合计规模  ÷  沪深300指数计算用市值",
   "window": {
     "start": "2023-11-01",
-    "end": "2026-11-30"
+    "end": "2026-12-01"
   },
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "first_official_anchor": "2024-12-31",
-  "latest_official_anchor": "2026-11-30",
+  "latest_official_anchor": "2026-12-01",
   "trading_days": 731,
   "trading_days_in_window": 731,
-  "series_rows": 747,
+  "series_rows": 748,
   "basket": {
     "fixed": true,
     "as_of_shares_nav": "2026-11-06",
@@ -36,7 +36,7 @@
       }
     ],
     "line": "固定篮子（按2026-11-06官方份额×单位净值）：510300华泰柏瑞 · 510310易方达 · 510330华夏 · 159919嘉实 · 515330天弘",
-    "window_line": "区间：2023-11-01至2026-11-30（A股交易日）"
+    "window_line": "区间：2023-11-01至2026-12-01（A股交易日）"
   },
   "formula": "公式：占比 = Σ(基金份额×单位净值) / 中证官方「指数市值」（计算用股本口径）。公开日频自由流通市值未能获得，未用总市值或流通市值替代。分母自2024-12-31起按官方时点锚定、期间按沪深300点位插值。",
   "note": "计算用市值 ≠ 自由流通市值（计算用股本由自由流通量经分级靠档得到，也不是总市值或交易所流通市值）。占比仅自 2024-12-31 起画。",
@@ -159,6 +159,11 @@
       "date": "2026-11-30",
       "calc_mkv_yi": 234247.8,
       "ratio_pct": 2.4347521413811855
+    },
+    {
+      "date": "2026-12-01",
+      "calc_mkv_yi": 232415.7,
+      "ratio_pct": 2.441820850973482
     }
   ],
   "labels": {
@@ -343,18 +348,18 @@
     "pre_first_official"
   ],
   "source": "database",
-  "latest_trade_date": "2026-11-30",
-  "latest_ratio_pct": 2.4347521413811855,
+  "latest_trade_date": "2026-12-01",
+  "latest_ratio_pct": 2.441820850973482,
   "latest_denom_flag": "official",
-  "latest_calc_mkv_yi": 234247.8,
-  "latest_anchor_date": "2026-11-30",
-  "latest_aum_sum_yi": 5703.353326638316,
-  "latest_prev_date": "2026-11-27",
-  "latest_ratio_pct_chg": -0.04228715785457027,
-  "latest_aum_sum_yi_chg": -26.567668088304345,
+  "latest_calc_mkv_yi": 232415.7,
+  "latest_anchor_date": "2026-12-01",
+  "latest_aum_sum_yi": 5675.175023535975,
+  "latest_prev_date": "2026-11-30",
+  "latest_ratio_pct_chg": 0.0070687095922963294,
+  "latest_aum_sum_yi_chg": -28.17830310234058,
   "window_denom_flag_counts": {
     "pre_first_official": 284,
-    "official": 23,
+    "official": 24,
     "interpolated": 440
   },
   "ratio_from": "2024-12-31"
